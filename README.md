@@ -16,7 +16,10 @@ Só para um projeto (compartilhada com quem usa o repo):
 git clone https://github.com/igorcasconi/layout-spec-skill.git .claude/skills/layout-spec
 ```
 
-Requisitos: Chrome com a extensão Claude in Chrome conectada e conta logada no Figma.
+## Requisitos
+
+- **Extensão [Claude in Chrome](https://claude.com/chrome) instalada e conectada.** É por ela que o Claude abre e lê o site do Figma (painel de propriedades, camadas, screenshots). Sem a extensão a skill não consegue ler o layout.
+- **Conta logada no Figma nesse Chrome**, com acesso ao arquivo (visualização já basta). O Figma bloqueia a inspeção para quem não está logado.
 
 ## Usar
 
