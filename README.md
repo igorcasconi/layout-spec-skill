@@ -1,17 +1,17 @@
-# figma-spec
+# layout-spec
 
 Skill Claude Code: lê frame/componente/página do Figma pelo navegador e gera spec de design (cores, padding, margins, tipografia, radius, sombras, auto-layout, tokens).
 
 ## Instalar
 
 ```bash
-ln -s ~/projects-igor/figma-spec ~/.claude/skills/figma-spec
+ln -s ~/projects-igor/figma-spec ~/.claude/skills/layout-spec
 ```
 
 ## Usar
 
 ```
-/figma-spec https://www.figma.com/design/<fileKey>/<nome>?node-id=12-345
+/layout-spec https://www.figma.com/design/<fileKey>/<nome>?node-id=12-345
 ```
 
 Saída: `.specs/figma/<slug>.md` no projeto atual.

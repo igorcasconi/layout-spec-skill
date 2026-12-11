@@ -1,9 +1,9 @@
 ---
-name: figma-spec
-description: Lê um frame, componente ou página do Figma abrindo o link no navegador e gera spec de design pronta pra implementar — cores, padding, margins, gaps, tamanhos, tipografia (fonte, peso, tamanho, line-height, letter-spacing), radius, bordas, sombras, auto-layout e tokens. Use quando o usuário passar link figma.com/design|file|proto, ou disser "lê esse figma", "extrai spec do figma", "medidas do figma", "figma spec", "o que tem nesse layout do figma", "/figma-spec <link>".
+name: layout-spec
+description: Lê um frame, componente ou página do Figma abrindo o link no navegador e gera spec de design pronta pra implementar — cores, padding, margins, gaps, tamanhos, tipografia (fonte, peso, tamanho, line-height, letter-spacing), radius, bordas, sombras, auto-layout e tokens. Use quando o usuário passar link figma.com/design|file|proto, ou disser "lê esse figma", "extrai spec do figma", "medidas do figma", "figma spec", "layout spec", "o que tem nesse layout do figma", "/layout-spec <link>".
 ---
 
-# figma-spec
+# layout-spec
 
 Entrada: link Figma (`figma.com/design/<fileKey>/<nome>?node-id=12-345`). Saída: **só spec de design** (markdown). Não gera código.
 
