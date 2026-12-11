@@ -31,17 +31,18 @@ Saída: `.specs/figma/<slug>.md` no projeto atual.
 
 ## Como lê
 
-1. Plugin API (`figma` global) via JS no navegador → `scripts/extract-node.js`. Precisa de acesso de edição no arquivo.
-2. Fallback: painel Dev Mode/Inspect.
-3. Último recurso: medição por pixel (`references/pixel-measure.md`).
+1. **Plugin API** (`figma` global) via JS na página → `scripts/extract-node.js`. Lê a árvore inteira de uma vez. Só disponível quando a conta tem acesso de edição ao arquivo.
+2. **Painel Properties** (caso comum, funciona só com visualização). Seleciona camada por camada no canvas (`cmd+click` desce, `shift+Enter` sobe pro pai) e lê o painel com `scripts/read-panel.js`: tamanho, auto-layout, padding, gap, radius, borda, cores com token e tipografia. Dev Mode não é usado (exige plano pago).
+3. **Cálculo por pixel** complementa o que o painel não mostra (distância entre elementos, largura de colunas, cor de borda). Escala tirada de um elemento com largura conhecida; medidas validadas por soma (padding + filhos + gaps = altura do pai). Ver `references/pixel-measure.md`. Valores calculados saem marcados `~aprox`.
 
-Login no Figma é feito pelo usuário no navegador.
+A skill só lê: não edita nada no Figma. Login é feito pelo usuário no Chrome; a skill nunca digita senha.
 
 ## Estrutura
 
 ```
 SKILL.md                     instruções da skill
-scripts/extract-node.js      extrator rodado na página do Figma
+scripts/extract-node.js      extrator via Plugin API (acesso de edição)
+scripts/read-panel.js        lê o painel Properties da seleção (view-only)
 references/spec-template.md  formato da spec
 references/pixel-measure.md  fallback de medição
 ```
