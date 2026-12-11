@@ -4,9 +4,19 @@ Skill Claude Code: lê frame/componente/página do Figma pelo navegador e gera s
 
 ## Instalar
 
+Para todos os projetos (skill pessoal):
+
 ```bash
-ln -s ~/projects-igor/figma-spec ~/.claude/skills/layout-spec
+git clone https://github.com/igorcasconi/layout-spec-skill.git ~/.claude/skills/layout-spec
 ```
+
+Só para um projeto (compartilhada com quem usa o repo):
+
+```bash
+git clone https://github.com/igorcasconi/layout-spec-skill.git .claude/skills/layout-spec
+```
+
+Requisitos: Chrome com a extensão Claude in Chrome conectada e conta logada no Figma.
 
 ## Usar
 
